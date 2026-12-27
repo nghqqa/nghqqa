@@ -18,11 +18,3 @@
 | **Context Vault** | 本地优先跨 AI 编程工具上下文资产库与 6 工具 MCP 记忆服务，配套 162 题零泄漏基准 **CodingVault-Bench**（Python · MIT） | [Repo](https://github.com/nghqqa/context-vault) \| [Live Site](https://vault.nghqqa.cn) |
 | **Tizhou（砺知考公工作台）** | 本地优先桌面学习工作台，支持扫描件 OCR、题库直导与真题模考（TypeScript · MIT 二创维护版） | [Repo](https://github.com/nghqqa/tizhou) \| [Live Site](https://tizhou.nghqqa.cn/) |
 | **Paper Studio（研稿）** | 自托管科研团队协同写作平台：原生 Word 与 LaTeX 同工作台（TypeScript / Python · Apache-2.0） | [Repo](https://github.com/nghqqa/paper-studio) \| [Live Site](https://paper.nghqqa.cn/) |
-
----
-
-## Selected Publications & IP
-
-1. **CCF T2 一作论文** — 《模式识别与人工智能》（2026）
-2. **CCF T1 录用论文** — 《中文信息学报》（第二作者）
-3. **CCL 2026 / Data Intelligence 英文论文**（第三作者）& **授权国家发明专利**（`ZL 2026 1 0015080.0`）
