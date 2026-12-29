@@ -6,7 +6,7 @@
 - **Focus:** `Few-shot NER` · `LLM & Multi-Agent Systems` · `Context Engineering`
 - **Stack:** `Python` · `TypeScript` · `React` · `Electron` · `FastAPI` · `MCP`
 
-[个人博客](https://www.nghqqa.cn/) · [MergePilot 官网](https://mergepilot.nghqqa.cn/) · [Context Vault 官网](https://vault.nghqqa.cn) · [ngh@jxnu.edu.cn](mailto:ngh@jxnu.edu.cn)
+[个人博客](https://www.nghqqa.cn/) · [Paper Studio](https://paper.nghqqa.cn/) · [Context Vault](https://vault.nghqqa.cn/) · [MergePilot](https://mergepilot.nghqqa.cn/) · [SmartTools](https://tools.nghqqa.cn/) · [ZPocket](https://zpocket.nghqqa.cn/) · [TiZhou](https://tizhou.nghqqa.cn/) · [ngh@jxnu.edu.cn](mailto:ngh@jxnu.edu.cn)
 
 ---
 
@@ -14,7 +14,9 @@
 
 | 项目 | 核心定位与亮点 | 链接 |
 | :--- | :--- | :--- |
-| **MergePilot** | 可审计多智能体 PR 审修工作台（受控远端写、高危人工审批、两阶段预览确认）；**GOAI 开源新锐奖（2999 队前 0.5%）** | [Repo](https://github.com/nghqqa/MergePilot) \| [Live Site](https://mergepilot.nghqqa.cn/) |
-| **Context Vault** | 本地优先跨 AI 编程工具上下文资产库与 6 工具 MCP 记忆服务，配套 162 题零泄漏基准 **CodingVault-Bench**（Python · MIT） | [Repo](https://github.com/nghqqa/context-vault) \| [Live Site](https://vault.nghqqa.cn) |
-| **Tizhou（砺知考公工作台）** | 本地优先桌面学习工作台，支持扫描件 OCR、题库直导与真题模考（TypeScript · MIT 二创维护版） | [Repo](https://github.com/nghqqa/tizhou) \| [Live Site](https://tizhou.nghqqa.cn/) |
-| **Paper Studio（研稿）** | 自托管科研团队协同写作平台：原生 Word 与 LaTeX 同工作台（TypeScript / Python · Apache-2.0） | [Repo](https://github.com/nghqqa/paper-studio) \| [Live Site](https://paper.nghqqa.cn/) |
+| **Paper Studio（研稿）** | Apache-2.0 开源自托管 Overleaf 替代：原生 LaTeX（Yjs CRDT + Track Changes）与 Word（.docx）期刊模板同工作台，内置 AI Diff 审改、7 出版商 AI 披露卡、文献核验与 MCP Server | [Repo](https://github.com/nghqqa/paper-studio) \| [Live Site](https://paper.nghqqa.cn/) |
+| **Context Vault** | 本地优先跨 AI 编程工具上下文资产库与 MCP 记忆服务（Cursor / Claude Code / Windsurf / Codex），配套 162 题零泄漏基准 **CodingVault-Bench**（Python · MIT） | [Repo](https://github.com/nghqqa/context-vault) \| [Live Site](https://vault.nghqqa.cn/) |
+| **MergePilot** | 可审计多智能体 PR 审修工作台（独立 Reviewer/Fixer/Verifier、受控远端写、两阶段人工审批）；**GOAI 开源新锐奖（2999 队前 0.5%）** | [Repo](https://github.com/nghqqa/MergePilot) \| [Live Site](https://mergepilot.nghqqa.cn/) |
+| **ZPocket** | ZCode 桌面编程智能体原生安卓伴侣客户端：实时监控任务进度、通知栏一键审批权限与产物同步（Flutter · Open Source） | [Repo](https://github.com/nghqqa/zpocket) \| [Live Site](https://zpocket.nghqqa.cn/) |
+| **Tizhou（题舟）** | 本地优先桌面考公学习工作台，支持扫描件 OCR、题库直导与真题模考（TypeScript · MIT） | [Repo](https://github.com/nghqqa/tizhou) \| [Live Site](https://tizhou.nghqqa.cn/) |
+| **SmartTools** | 免登录、无水印免费在线工具箱：最高 100MB 图片/PDF 批量压缩、Real-ESRGAN AI 超分、考公/教资 AI 证件照、纯本地身份证 A4 防盗排版与 EXIF 隐私脱敏 | [Live Site](https://tools.nghqqa.cn/) |
