@@ -6,7 +6,7 @@
 - **Focus:** `Few-shot NER` · `LLM & Multi-Agent Systems` · `Context Engineering`
 - **Stack:** `Python` · `TypeScript` · `React` · `Electron` · `FastAPI` · `MCP`
 
-[个人博客](https://www.nghqqa.cn/) · [Paper Studio](https://paper.nghqqa.cn/) · [Context Vault](https://vault.nghqqa.cn/) · [MergePilot](https://mergepilot.nghqqa.cn/) · [SmartTools](https://tools.nghqqa.cn/) · [ZPocket](https://zpocket.nghqqa.cn/) · [TiZhou](https://tizhou.nghqqa.cn/) · [SpeakType](https://speaktype.zalize.com/) · [ngh@jxnu.edu.cn](mailto:ngh@jxnu.edu.cn)
+[个人博客](https://www.nghqqa.cn/) · [Paper Studio](https://paper.nghqqa.cn/) · [Context Vault](https://vault.nghqqa.cn/) · [MergePilot](https://mergepilot.nghqqa.cn/) · [SmartTools](https://tools.nghqqa.cn/) · [ZPocket](https://zpocket.nghqqa.cn/) · [TiZhou](https://tizhou.nghqqa.cn/) · [IndexRadar](https://nghqqa.github.io/indexradar/) · [SpeakType](https://speaktype.zalize.com/) · [ngh@jxnu.edu.cn](mailto:ngh@jxnu.edu.cn)
 
 ---
 
@@ -21,3 +21,4 @@
 | **Tizhou（题舟）** | 本地优先桌面考公学习工作台，支持扫描件 OCR、题库直导与真题模考（TypeScript · MIT） | [Repo](https://github.com/nghqqa/tizhou) \| [Live Site](https://tizhou.nghqqa.cn/) |
 | **SmartTools** | 免登录、无水印免费在线工具箱：最高 100MB 图片/PDF 批量压缩、Real-ESRGAN AI 超分、考公/教资 AI 证件照、纯本地身份证 A4 防盗排版与 EXIF 隐私脱敏 | [Live Site](https://tools.nghqqa.cn/) |
 | **SpeakType（协作项目）** | 开源本地优先 AI 语音输入法（Windows / macOS 预览）：按住说话、松手文字直达任意应用光标，内置离线 SenseVoice / Parakeet / Whisper、自学习词典与手机无线麦克风（Electron · MIT） | [Repo](https://github.com/wookat/speaktype) \| [Live Site](https://speaktype.zalize.com/) |
+| **IndexRadar（收录雷达）** | 开源自托管多站点 SEO & GEO（AI 搜索）巡检控制台：14 项自动化体检（含 `llms.txt`）、Nginx 零侵入 30+ 搜索引擎与 AI 爬虫雷达、GSC/Bing 官方报表与国内桥接、IndexNow 与百度推送（~55 MiB 内存 · FastAPI · MIT） | [Repo](https://github.com/nghqqa/indexradar) \| [Live Site](https://nghqqa.github.io/indexradar/) |
